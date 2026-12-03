@@ -28,6 +28,9 @@ int main(void) {
     }
     g_banner_checksum = checksum;
 
+    /* Trigger SVCall (lands in Default_Handler) to inspect hardware stacking */
+    __asm volatile("svc #0");
+
     uint32_t pattern_len = (uint32_t)(sizeof(kLedPattern) / sizeof(kLedPattern[0]));
 
     while (1) {
