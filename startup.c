@@ -12,7 +12,6 @@ void Reset_Handler(void) {
   for (dst = &_sbss; dst < &_ebss;) {
     *dst++ = 0;
   }
-  main();
   while (1);
 }
 
