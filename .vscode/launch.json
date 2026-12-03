@@ -11,7 +11,8 @@
             "gdbPort": 3333,
             "machine": "${make:QEMU_MACH}",
             "buildCommand": "make -C ${workspaceFolder}",
-            "ledRegister": "${make:LED_ADDR}"
+            "ledRegister": "${make:LED_ADDR}",
+            "disassembly": "bottom"
         }
     ]
 }
