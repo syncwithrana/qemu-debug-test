@@ -10,7 +10,7 @@ TARGET       = $(BUILD_DIR)/rtos.elf
 CFLAGS       = -mcpu=cortex-m3 -mthumb -ffreestanding -O0 -g -Wall -I. -Isrc
 LDFLAGS      = -T linker.ld -nostartfiles -nostdlib
 SRC_FILES    = $(shell find src -type f -name '*.c' 2>/dev/null)
-SRCS         = startup.c main.c $(SRC_FILES)
+SRCS         = startup.c $(SRC_FILES)
 OBJS         = $(patsubst %.c,$(BUILD_DIR)/%.o,$(SRCS))
 DEPS         = $(OBJS:.o=.d)
 
